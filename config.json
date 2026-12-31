@@ -1,0 +1,12 @@
+{
+  "backend": "hybrid",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_timeout_sec": 12.0,
+  "ollama_base_url": "http://127.0.0.1:11434",
+  "ollama_model": "qwen3.5:4b",
+  "ollama_fallback_model": "qwen3.5:0.8b",
+  "ollama_timeout_sec": 45.0,
+  "auto_start_ollama": true,
+  "temperature": 0.1,
+  "max_input_chars": 12000
+}
